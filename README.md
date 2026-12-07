@@ -63,16 +63,16 @@ export const POST = handler;
 
 Configure the environment variables in your deployment:
 
-| Variable               | Required | Default         | Description                                                                             |
-| ---------------------- | -------- | --------------- | --------------------------------------------------------------------------------------- |
-| `SCOPEDB_ENDPOINT`     | Yes      | —               | ScopeDB Cloud workspace endpoint (for example, `https://<id>.scopedb.cloud`)            |
-| `SCOPEDB_API_KEY`      | Yes      | —               | ScopeDB workspace API key with append access to the target table                        |
-| `VERCEL_DRAIN_SECRET`  | Yes*     | —               | Vercel Drain Signing Secret used to verify `x-vercel-signature` (`HMAC-SHA1`)           |
-| `DRAIN_AUTH_TOKEN`     | Yes*     | —               | Optional Bearer token alternative if authenticating via `Authorization: Bearer <token>` |
-| `VERCEL_VERIFY_TOKEN`  | No       | —               | Optional verification challenge echoed in `x-vercel-verify`                             |
-| `SCOPEDB_DATABASE`     | No       | `scopedb`       | Target database name                                                                    |
-| `SCOPEDB_SCHEMA`       | No       | `public`        | Target schema name                                                                      |
-| `SCOPEDB_TABLE`        | No       | `vercel_events` | Target table name                                                                       |
+| Variable               | Required | Default         | Description                                                                                 |
+| ---------------------- | -------- | --------------- | ------------------------------------------------------------------------------------------- |
+| `SCOPEDB_ENDPOINT`     | Yes      | —               | ScopeDB Cloud workspace endpoint (for example, `https://ap-southeast-1.aws.scopedb.cloud`)  |
+| `SCOPEDB_API_KEY`      | Yes      | —               | ScopeDB workspace API key with append access to the target table                            |
+| `VERCEL_DRAIN_SECRET`  | Yes*     | —               | Vercel Drain Signing Secret used to verify `x-vercel-signature` (`HMAC-SHA1`)               |
+| `DRAIN_AUTH_TOKEN`     | Yes*     | —               | Optional Bearer token alternative if authenticating via `Authorization: Bearer <token>`     |
+| `VERCEL_VERIFY_TOKEN`  | No       | —               | Optional verification challenge echoed in `x-vercel-verify`                                 |
+| `SCOPEDB_DATABASE`     | No       | `scopedb`       | Target database name                                                                        |
+| `SCOPEDB_SCHEMA`       | No       | `public`        | Target schema name                                                                          |
+| `SCOPEDB_TABLE`        | No       | `vercel_events` | Target table name                                                                           |
 
 ### 3. Connect Vercel Drains (Pro / Enterprise) or Next.js `after()` (Hobby + Pro)
 
